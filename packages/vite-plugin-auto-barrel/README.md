@@ -8,6 +8,19 @@ The plugin scans sources, writes entry files under `.auto-barrel/` (configurable
 
 ```bash
 vp add -D vite-plugin-auto-barrel
+# or: pnpm add -D vite-plugin-auto-barrel
+```
+
+## Publish (maintainers)
+
+From the monorepo root, after bumping `packages/vite-plugin-auto-barrel/package.json` version:
+
+```bash
+vp run vite-plugin-auto-barrel#build
+# local:
+pnpm --filter vite-plugin-auto-barrel publish --access public
+# or tag release (CI):
+git tag v0.1.0 && git push origin v0.1.0
 ```
 
 ## Annotate

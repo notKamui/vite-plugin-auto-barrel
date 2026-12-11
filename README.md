@@ -48,3 +48,13 @@ vp run build
 - Plugin: `vp pack`
 - Demo lib: `vp build` / `vp run @auto-barrel/demo-lib#build`
 - Demo app: `vp run @auto-barrel/demo-app#typecheck` / `vp run @auto-barrel/demo-app#start`
+
+## Release plugin
+
+Bump `packages/vite-plugin-auto-barrel` version, then either:
+
+```bash
+pnpm release:plugin
+```
+
+or push a `v*` tag (GitHub Actions publishes to npm with provenance; needs `NPM_TOKEN` secret).

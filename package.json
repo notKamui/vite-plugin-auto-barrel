@@ -1,12 +1,13 @@
 {
-  "name": "auto-barrel-vite-plugin",
+  "name": "@auto-barrel/monorepo",
   "private": true,
   "type": "module",
   "scripts": {
     "build": "vp run -r build",
     "dev": "vp run @auto-barrel/demo-lib#dev",
     "typecheck": "vp run -r typecheck",
-    "prepare": "vp config"
+    "prepare": "vp config",
+    "release:plugin": "pnpm --filter vite-plugin-auto-barrel run release"
   },
   "devDependencies": {
     "vite-plus": "catalog:"
