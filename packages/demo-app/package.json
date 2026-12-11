@@ -1,0 +1,17 @@
+{
+  "name": "@auto-barrel/demo-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vpx src/main.ts"
+  },
+  "dependencies": {
+    "@auto-barrel/demo-lib": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "typescript": "catalog:",
+    "vite-plus": "catalog:"
+  }
+}
