@@ -1,0 +1,33 @@
+{
+  "name": "@auto-barrel/demo-lib",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Demo library using vite-plugin-auto-barrel",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./client": {
+      "types": "./dist/client.d.ts",
+      "default": "./dist/client.js"
+    },
+    "./server": {
+      "types": "./dist/server.d.ts",
+      "default": "./dist/server.js"
+    }
+  },
+  "scripts": {
+    "dev": "vp build --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@typescript/typescript6": "catalog:",
+    "typescript": "catalog:",
+    "unplugin-dts": "^1.1.2",
+    "vite": "catalog:",
+    "vite-plugin-auto-barrel": "workspace:*",
+    "vite-plus": "catalog:"
+  }
+}
